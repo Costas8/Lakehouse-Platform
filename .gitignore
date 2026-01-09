@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Spark / Hadoop
+spark-warehouse/
+.metastore_db/
+
+# Data (DO NOT COMMIT)
+data/
+
+# Docker
+.pgdata/
+pgdata/
+
+# OS
+.DS_Store
+Thumbs.db
